@@ -313,14 +313,13 @@ export const Header: React.FC<HeaderProps> = ({
                         onOpenAbout();
                       } else if (item.id === 'news') {
                         scrollToSection('news-section');
-                      } else if (item.id === 'preparatoire') {
-                        onOpenPole('preparatoire');
-                      } else if (item.id === 'degres') {
-                        onOpenPole('degre-1');
-                      } else if (item.id === 'langues') {
-                        onOpenPole('pole-langues');
-                      } else if (item.id === 'ateliers') {
-                        onOpenPole('ateliers-arts');
+                      } else if (
+                        item.id === 'annee-1' ||
+                        item.id === 'annee-3' ||
+                        item.id === 'annee-5' ||
+                        item.id === 'annee-6'
+                      ) {
+                        onOpenPole(item.id);
                       }
                     }}
                     className="w-full px-4 py-2.5 rounded-[18px] text-base font-semibold text-[#181A1E] hover:bg-[#EEF2F6] transition-colors cursor-pointer text-start flex items-center justify-between group"

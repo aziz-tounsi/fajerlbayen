@@ -47,31 +47,28 @@ const GRADE_OPTIONS: SelectOption[] = [
     label: { fr: 'Année préparatoire (5 ans)', ar: 'السنة التحضيرية (5 سنوات)' },
   },
   {
-    value: '1re année de base',
-    label: { fr: '1re année de base (1er Degré)', ar: 'السنة الأولى أساسي (الدرجة الأولى)' },
+    value: '1re année',
+    label: { fr: '1re année', ar: 'السنة الأولى ابتدائي' },
   },
   {
-    value: '2e année de base',
-    label: { fr: '2e année de base (1er Degré)', ar: 'السنة الثانية أساسي (الدرجة الأولى)' },
+    value: '2e année',
+    label: { fr: '2e année', ar: 'السنة الثانية ابتدائي' },
   },
   {
-    value: '3e année de base',
-    label: { fr: '3e année de base (2e Degré)', ar: 'السنة الثالثة أساسي (الدرجة الثانية)' },
+    value: '3e année',
+    label: { fr: '3e année', ar: 'السنة الثالثة ابتدائي' },
   },
   {
-    value: '4e année de base',
-    label: { fr: '4e année de base (2e Degré)', ar: 'السنة الرابعة أساسي (الدرجة الثانية)' },
+    value: '4e année',
+    label: { fr: '4e année', ar: 'السنة الرابعة ابتدائي' },
   },
   {
-    value: '5e année de base',
-    label: { fr: '5e année de base (3e Degré)', ar: 'السنة الخامسة أساسي (الدرجة الثالثة)' },
+    value: '5e année',
+    label: { fr: '5e année', ar: 'السنة الخامسة ابتدائي' },
   },
   {
-    value: '6e année de base (Prépa Sixième)',
-    label: {
-      fr: '6e année de base (Prépa Sixième)',
-      ar: 'السنة السادسة أساسي (تأهيل السيزيام)',
-    },
+    value: '6e année',
+    label: { fr: '6e année (Sixième)', ar: 'السنة السادسة ابتدائي (السيزيام)' },
   },
 ];
 

@@ -33,10 +33,11 @@
       content="index, follow, max-image-preview:large, max-snippet:-1"
     />
 
-    <!-- Bilingual Hreflang Alternates -->
-    <link rel="alternate" hreflang="fr-TN" href="/?lang=fr" />
-    <link rel="alternate" hreflang="ar-TN" href="/?lang=ar" />
-    <link rel="alternate" hreflang="x-default" href="/" />
+    <!-- Canonical & Bilingual Hreflang Alternates -->
+    <link rel="canonical" href="https://fajerlbayen.vercel.app/" />
+    <link rel="alternate" hreflang="fr-TN" href="https://fajerlbayen.vercel.app/?lang=fr" />
+    <link rel="alternate" hreflang="ar-TN" href="https://fajerlbayen.vercel.app/?lang=ar" />
+    <link rel="alternate" hreflang="x-default" href="https://fajerlbayen.vercel.app/" />
 
     <!-- Local Tunisia / Kairouan Geo Meta -->
     <meta name="geo.region" content="TN-41" />
@@ -46,6 +47,7 @@
 
     <!-- Open Graph / Facebook Rich Preview -->
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://fajerlbayen.vercel.app/" />
     <meta property="og:site_name" content="École Primaire Privée Fajr AlBayan" />
     <meta property="og:locale" content="fr_TN" />
     <meta property="og:locale:alternate" content="ar_TN" />
@@ -57,7 +59,7 @@
       property="og:description"
       content="Année préparatoire et enseignement de base (1re à 6e année) à la Rue Ibn Al Jazar, 3100 Kairouan. المدرسة الابتدائية الخاصة فجر البيان بالقيروان."
     />
-    <meta property="og:image" content="/images/campus-banner.jpg" />
+    <meta property="og:image" content="https://fajerlbayen.vercel.app/images/campus-banner.jpg" />
     <meta property="og:image:width" content="1408" />
     <meta property="og:image:height" content="768" />
     <meta
@@ -79,7 +81,7 @@
       name="twitter:description"
       content="Année préparatoire et 1re à 6e année de base à Rue Ibn Al Jazar, 3100 Kairouan. Partenariats Alliance Française Kairouan & MEDEX."
     />
-    <meta name="twitter:image" content="/images/campus-banner.jpg" />
+    <meta name="twitter:image" content="https://fajerlbayen.vercel.app/images/campus-banner.jpg" />
 
     <!-- Premium Editorial Latin & Modern Arabic Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -96,13 +98,14 @@
         "@graph": [
           {
             "@type": ["ElementarySchool", "EducationalOrganization", "LocalBusiness"],
-            "@id": "#school",
+            "@id": "https://fajerlbayen.vercel.app/#school",
+            "url": "https://fajerlbayen.vercel.app/",
             "name": "École Primaire Privée Fajr AlBayan",
             "alternateName": "المدرسة الابتدائية الخاصة فجر البيان",
             "slogan": "L'excellence au service de nos enfants — التميّز في خدمة أبنائنا",
-            "description": "École primaire privée à Kairouan offrant l'année préparatoire et les trois degrés de l'enseignement de base (1re à 6e année) avec ouverture trilingue en collaboration avec l'Alliance Française Kairouan et le centre MEDEX.",
-            "image": "/images/campus-banner.jpg",
-            "logo": "/favicon.svg",
+            "description": "École primaire privée à Kairouan offrant l'année préparatoire et les 6 niveaux du primaire séparés (1re, 2e, 3e, 4e, 5e et 6e année) avec ouverture linguistique en collaboration avec l'Alliance Française Kairouan et le centre MEDEX.",
+            "image": "https://fajerlbayen.vercel.app/images/campus-banner.jpg",
+            "logo": "https://fajerlbayen.vercel.app/favicon.svg",
             "telephone": "+216 92 811 528",
             "email": "fajr.al.bayan.2026@gmail.com",
             "address": {
@@ -129,22 +132,23 @@
           },
           {
             "@type": "WebSite",
-            "@id": "#website",
+            "@id": "https://fajerlbayen.vercel.app/#website",
+            "url": "https://fajerlbayen.vercel.app/",
             "name": "École Primaire Privée Fajr AlBayan",
             "inLanguage": ["fr-TN", "ar-TN"],
-            "publisher": { "@id": "#school" }
+            "publisher": { "@id": "https://fajerlbayen.vercel.app/#school" }
           },
           {
             "@type": "ItemList",
-            "@id": "#cycles",
-            "name": "Pôles et Degrés Pédagogiques Fajr AlBayan",
+            "@id": "#niveaux",
+            "name": "Les 6 niveaux du primaire à Fajr AlBayan",
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Année préparatoire & Éveil (5 ans)" },
-              { "@type": "ListItem", "position": 2, "name": "1er Degré · 1re & 2e année de base" },
-              { "@type": "ListItem", "position": 3, "name": "2e Degré · 3e & 4e année de base" },
-              { "@type": "ListItem", "position": 4, "name": "3e Degré · 5e & 6e année (Prépa Sixième)" },
-              { "@type": "ListItem", "position": 5, "name": "Pôle Langues · Alliance Française Kairouan & MEDEX" },
-              { "@type": "ListItem", "position": 6, "name": "Éveil scientifique, Arts & Numérique" }
+              { "@type": "ListItem", "position": 1, "name": "1re année" },
+              { "@type": "ListItem", "position": 2, "name": "2e année" },
+              { "@type": "ListItem", "position": 3, "name": "3e année" },
+              { "@type": "ListItem", "position": 4, "name": "4e année" },
+              { "@type": "ListItem", "position": 5, "name": "5e année" },
+              { "@type": "ListItem", "position": 6, "name": "6e année (Sixième)" }
             ]
           },
           {
@@ -163,7 +167,7 @@
                 "addressCountry": "TN"
               }
             },
-            "organizer": { "@id": "#school" },
+            "organizer": { "@id": "https://fajerlbayen.vercel.app/#school" },
             "url": "https://www.facebook.com/events/1177920331288805/"
           },
           {
@@ -182,7 +186,7 @@
                 "addressCountry": "TN"
               }
             },
-            "organizer": { "@id": "#school" },
+            "organizer": { "@id": "https://fajerlbayen.vercel.app/#school" },
             "url": "https://www.facebook.com/events/1072060235688515/"
           },
           {
@@ -198,10 +202,10 @@
               },
               {
                 "@type": "Question",
-                "name": "Quels degrés et langues sont enseignés à Fajr AlBayan Kairouan ?",
+                "name": "Quels niveaux et langues sont enseignés à Fajr AlBayan Kairouan ?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "L'établissement accueille les élèves de l'année préparatoire jusqu'à la 6e année de base (les trois degrés du primaire tunisien) avec un programme trilingue renforcé en partenariat avec l'Alliance Française Kairouan et le centre MEDEX."
+                  "text": "L'établissement accueille les élèves de l'année préparatoire et des 6 années du primaire (1re, 2e, 3e, 4e, 5e et 6e année) avec un programme renforcé en partenariat avec l'Alliance Française Kairouan et le centre MEDEX."
                 }
               },
               {
@@ -217,8 +221,8 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-CaRKVddG.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-_HXN3NVG.css">
+    <script type="module" crossorigin src="/assets/index-3hnfwJr6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-C2iKzeOa.css">
   </head>
   <body>
     <div id="root"></div>

@@ -142,10 +142,9 @@ export const Footer: React.FC<FooterProps> = ({
                         href={item.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 hover:underline"
+                        className="hover:underline"
                       >
-                        <span>{item.label}</span>
-                        <span className="text-xs opacity-70">↗</span>
+                        {item.label}
                       </a>
                     </li>
                   ))}
