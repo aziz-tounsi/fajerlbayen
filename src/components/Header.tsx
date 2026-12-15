@@ -124,6 +124,11 @@ export const Header: React.FC<HeaderProps> = ({
               href="#top"
               className="flex items-center gap-2 text-[11px] sm:text-xs font-extrabold tracking-[0.16em] uppercase whitespace-nowrap truncate"
             >
+              <img
+                src="/images/fajr-logo.png"
+                alt="Logo École Primaire Privée Fajr AlBayan"
+                className="w-7 h-7 sm:w-8 sm:h-8 rounded-full object-contain shrink-0 drop-shadow-xs"
+              />
               <span>{lang === 'fr' ? 'FAJR ALBAYAN' : 'فجر البيان'}</span>
               <span
                 className="hidden lg:inline-block text-[10px] font-medium opacity-60 tracking-normal"
