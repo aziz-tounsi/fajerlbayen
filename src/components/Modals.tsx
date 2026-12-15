@@ -43,10 +43,6 @@ interface SelectOption {
 
 const GRADE_OPTIONS: SelectOption[] = [
   {
-    value: 'Année préparatoire (5 ans)',
-    label: { fr: 'Année préparatoire (5 ans)', ar: 'السنة التحضيرية (5 سنوات)' },
-  },
-  {
     value: '1re année',
     label: { fr: '1re année', ar: 'السنة الأولى ابتدائي' },
   },
@@ -132,7 +128,7 @@ const CustomSelect: React.FC<{
           data-lenis-prevent
           onWheel={(e) => e.stopPropagation()}
           onTouchMove={(e) => e.stopPropagation()}
-          className="animate-select-in absolute left-0 right-0 bottom-full mb-2 z-40 bg-white rounded-[24px] p-2 shadow-[0_24px_60px_rgba(24,26,30,0.18)] border border-[#E7E8EB] max-h-60 overflow-y-auto overscroll-contain custom-scroll space-y-1"
+          className="animate-select-in absolute left-0 right-0 bottom-full mb-2 z-40 bg-white rounded-[24px] p-2 shadow-[0_24px_60px_rgba(24,26,30,0.18)] border border-[#E7E8EB] max-h-80 overflow-y-auto overscroll-contain custom-scroll space-y-1"
         >
           {options.map((option) => {
             const isSelected = option.value === value;
@@ -475,8 +471,8 @@ export const Modals: React.FC<ModalsProps> = ({
 
               <p className="text-base sm:text-lg leading-relaxed text-[#22252B]">
                 {lang === 'fr'
-                  ? 'Implantée Rue Ibn Al Jazar au cœur de Kairouan, l’École Primaire Privée Fajr AlBayan place « l’excellence au service de nos enfants » au centre de chaque journée. De l’année préparatoire jusqu’à la 6e année de base (Prépa Sixième), nous appliquons le programme officiel tunisien enrichi d’une ouverture trilingue avec l’Alliance Française Kairouan et le centre MEDEX.'
-                  : 'تقع المدرسة الابتدائية الخاصة فجر البيان بنهج ابن الجزار في قلب القيروان، وتضع شعار « التميّز في خدمة أبنائنا » في صميم رسالتها التربوية. من السنة التحضيرية إلى السنة السادسة أساسي (التأهيل للسيزيام)، نُطبّق البرامج الوطنية التونسية معزّزة بالانفتاح اللغوي بالشراكة مع المعهد الفرنسي بالقيروان ومركز MEDEX.'}
+                  ? 'Implantée Rue Ibn Al Jazar au cœur de Kairouan, l’École Primaire Privée Fajr AlBayan place « l’excellence au service de nos enfants » au centre de chaque journée. De la 1re à la 6e année primaire, nous appliquons le programme officiel tunisien enrichi d’une ouverture linguistique avec l’Alliance Française Kairouan et le centre MEDEX.'
+                  : 'تقع المدرسة الابتدائية الخاصة فجر البيان بنهج ابن الجزار في قلب القيروان، وتضع شعار « التميّز في خدمة أبنائنا » في صميم رسالتها التربوية. من السنة الأولى إلى السنة السادسة ابتدائي، نُطبّق البرامج الوطنية التونسية معزّزة بالانفتاح اللغوي بالشراكة مع المعهد الفرنسي بالقيروان ومركز MEDEX.'}
               </p>
 
               <div className="grid sm:grid-cols-3 gap-4">
@@ -497,11 +493,11 @@ export const Modals: React.FC<ModalsProps> = ({
                   </div>
                 </div>
                 <div className="rounded-3xl bg-[#EEF2F6] p-5">
-                  <div className="text-2xl font-bold text-[#0F2B5B]">MR Sécurité</div>
+                  <div className="text-2xl font-bold text-[#0F2B5B]">1re – 6e</div>
                   <div className="text-xs font-medium text-[#44474F] mt-1">
                     {lang === 'fr'
-                      ? 'Accueil & campus sécurisés'
-                      : 'بيئة مدرسية آمنة ومحروسة'}
+                      ? 'Les 6 années du primaire'
+                      : 'السنوات الست للتعليم الابتدائي'}
                   </div>
                 </div>
               </div>

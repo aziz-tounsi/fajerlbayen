@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Lang, STAT_CARDS, UI_COPY } from '../data/schoolData';
 import { PillButton } from './Buttons';
 import { useInView } from '../hooks/useInView';
@@ -290,9 +291,9 @@ export const ExcellenceStatsSection: React.FC<ExcellenceStatsSectionProps> = ({
               scrollMobileTo(mobileIdx <= 0 ? STAT_CARDS.length - 1 : mobileIdx - 1)
             }
             aria-label={t.newsSection.prev}
-            className="w-10 h-10 rounded-full bg-white text-[#181A1E] shadow-xs flex items-center justify-center text-base cursor-pointer"
+            className="w-10 h-10 rounded-full bg-white text-[#181A1E] shadow-xs flex items-center justify-center cursor-pointer"
           >
-            <span className="rtl:rotate-180">←</span>
+            <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
           </button>
 
           <div className="flex items-center gap-1.5">
@@ -315,9 +316,9 @@ export const ExcellenceStatsSection: React.FC<ExcellenceStatsSectionProps> = ({
               scrollMobileTo(mobileIdx >= STAT_CARDS.length - 1 ? 0 : mobileIdx + 1)
             }
             aria-label={t.newsSection.next}
-            className="w-10 h-10 rounded-full bg-[#181A1E] text-white shadow-xs flex items-center justify-center text-base cursor-pointer"
+            className="w-10 h-10 rounded-full bg-[#181A1E] text-white shadow-xs flex items-center justify-center cursor-pointer"
           >
-            <span className="rtl:rotate-180">→</span>
+            <ArrowRight className="w-4 h-4 rtl:rotate-180" />
           </button>
         </div>
 

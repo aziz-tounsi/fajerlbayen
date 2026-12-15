@@ -82,13 +82,15 @@ export const UI_COPY = {
         { id: 'news', label: 'Actualités & Communiqués' },
       ],
       pedagogyCallout:
-        'Enseignement primaire tunisien complet : de la 1re à la 6e année (et année préparatoire)',
+        'Enseignement primaire complet : de la 1re à la 6e année',
       pedagogyCta: 'Nos 6 niveaux',
       pedagogyLinks: [
-        { id: 'annee-1', label: '1re & 2e année — Bases' },
-        { id: 'annee-3', label: '3e & 4e année — Sciences & Langues' },
-        { id: 'annee-5', label: '5e année — Consolidation' },
-        { id: 'annee-6', label: '6e année — Préparation Sixième' },
+        { id: 'annee-1', label: '1re année primaire' },
+        { id: 'annee-2', label: '2e année primaire' },
+        { id: 'annee-3', label: '3e année primaire' },
+        { id: 'annee-4', label: '4e année primaire' },
+        { id: 'annee-5', label: '5e année primaire' },
+        { id: 'annee-6', label: '6e année (Sixième)' },
       ],
     },
     hero: {
@@ -133,7 +135,7 @@ export const UI_COPY = {
       experienceTitle: 'Vivez Fajr AlBayan',
       experienceBtn: "L'expérience Fajr AlBayan",
       copyright:
-        '©2026 École Primaire Privée Fajr AlBayan · المدرسة الابتدائية الخاصة فجر البيان',
+        'Tous droits réservés 2026 · École Primaire Privée Fajr AlBayan · المدرسة الابتدائية الخاصة فجر البيان',
       legalLinks: ['Règlement intérieur', 'Charte d’excellence', 'Confidentialité'],
       reduceAnimations: 'Réduire les animations',
       restoreAnimations: 'Activer les animations',
@@ -154,10 +156,6 @@ export const UI_COPY = {
         {
           label: 'Centre de langues MEDEX',
           url: 'https://www.facebook.com/events/1177920331288805/',
-        },
-        {
-          label: 'MR Sécurité · Campus sûr',
-          url: 'https://www.facebook.com/profile.php?id=100083422806731',
         },
         {
           label: 'Page Facebook (1,4 K abonnés)',
@@ -189,13 +187,15 @@ export const UI_COPY = {
         { id: 'news', label: 'المستجدات والبلاغات' },
       ],
       pedagogyCallout:
-        'تعليم ابتدائي تونسي متكامل من السنة الأولى إلى السنة السادسة (مع السنة التحضيرية)',
+        'تعليم ابتدائي متكامل من السنة الأولى إلى السنة السادسة',
       pedagogyCta: 'مستوياتنا الستة',
       pedagogyLinks: [
-        { id: 'annee-1', label: 'السنة الأولى والثانية ابتدائي' },
-        { id: 'annee-3', label: 'السنة الثالثة والرابعة ابتدائي' },
+        { id: 'annee-1', label: 'السنة الأولى ابتدائي' },
+        { id: 'annee-2', label: 'السنة الثانية ابتدائي' },
+        { id: 'annee-3', label: 'السنة الثالثة ابتدائي' },
+        { id: 'annee-4', label: 'السنة الرابعة ابتدائي' },
         { id: 'annee-5', label: 'السنة الخامسة ابتدائي' },
-        { id: 'annee-6', label: 'السنة السادسة ابتدائي — السيزيام' },
+        { id: 'annee-6', label: 'السنة السادسة ابتدائي (السيزيام)' },
       ],
     },
     hero: {
@@ -239,7 +239,7 @@ export const UI_COPY = {
       experienceTitle: 'عيشوا فجر البيان',
       experienceBtn: 'تجربة فجر البيان',
       copyright:
-        '©2026 المدرسة الابتدائية الخاصة فجر البيان · École Primaire Privée Fajr AlBayan',
+        'جميع الحقوق محفوظة 2026 · المدرسة الابتدائية الخاصة فجر البيان',
       legalLinks: ['النظام الداخلي', 'ميثاق التميّز', 'السرية وحماية المعطيات'],
       reduceAnimations: 'تقليل الحركات',
       restoreAnimations: 'تفعيل الحركات',
@@ -262,10 +262,6 @@ export const UI_COPY = {
           url: 'https://www.facebook.com/events/1177920331288805/',
         },
         {
-          label: 'MR Sécurité · حماية الفضاء المدرسي',
-          url: 'https://www.facebook.com/profile.php?id=100083422806731',
-        },
-        {
           label: 'صفحة فيسبوك (1.4 ألف متابع)',
           url: 'https://www.facebook.com/profile.php?id=61590379124929',
         },
@@ -277,10 +273,10 @@ export const UI_COPY = {
 export const STAT_CARDS: StatCardItem[] = [
   {
     id: 'levels',
-    value: { fr: '6 + 1', ar: '6 + 1' },
+    value: { fr: '6', ar: '6' },
     description: {
-      fr: 'années de l’enseignement de base (1re à 6e) et année préparatoire',
-      ar: 'سنوات التعليم الأساسي (من الأولى إلى السادسة) والسنة التحضيرية',
+      fr: 'niveaux du primaire : de la 1re à la 6e année',
+      ar: 'مستويات التعليم الابتدائي: من السنة الأولى إلى السادسة',
     },
     theme: 'slate',
   },
@@ -312,11 +308,11 @@ export const STAT_CARDS: StatCardItem[] = [
     theme: 'white',
   },
   {
-    id: 'preparatoire',
-    value: { fr: '1', ar: '1' },
+    id: 'events',
+    value: { fr: '4', ar: '4' },
     description: {
-      fr: 'année préparatoire (5 ans) avant la 1re année primaire',
-      ar: 'سنة تحضيرية (5 سنوات) للتهيئة قبل السنة الأولى ابتدائي',
+      fr: 'grands événements et journées pédagogiques organisés en 2026',
+      ar: 'فعاليات وأيام تربوية بارزة خلال سنة 2026',
     },
     theme: 'slate',
   },
@@ -584,8 +580,8 @@ export const NEWS_ITEMS: NewsCommunicateItem[] = [
       ar: 'انطلاق السنة الدراسية الجديدة تحت شعار الجودة البيداغوجية، تفتّح التلميذ، وثقة الأولياء.',
     },
     fullText: {
-      fr: 'À l’occasion du mardi 8 septembre 2026, toute l’équipe pédagogique de Fajr AlBayan a accueilli les parents et élèves de Kairouan pour présenter le projet d’établissement : des classes lumineuses à effectif maîtrisé, un suivi personnalisé dès l’année préparatoire et l’excellence dans toutes les matières du programme officiel.',
-      ar: 'بمناسبة الثلاثاء 8 سبتمبر 2026، استقبل الإطار التربوي لمدرسة فجر البيان الأولياء والتلاميذ بالقيروان لتقديم مشروع المؤسسة القائم على أقسام مشرقة بعدد تلاميذ مدروس، ومرافقة فردية منذ السنة التحضيرية.',
+      fr: 'À l’occasion du mardi 8 septembre 2026, toute l’équipe pédagogique de Fajr AlBayan a accueilli les parents et élèves de Kairouan pour présenter le projet d’établissement : des classes lumineuses à effectif maîtrisé, un suivi personnalisé de la 1re à la 6e année et l’excellence dans toutes les matières du programme officiel.',
+      ar: 'بمناسبة الثلاثاء 8 سبتمبر 2026، استقبل الإطار التربوي لمدرسة فجر البيان الأولياء والتلاميذ بالقيروان لتقديم مشروع المؤسسة القائم على أقسام مشرقة بعدد تلاميذ مدروس، ومرافقة فردية من السنة الأولى إلى السنة السادسة.',
     },
     location: {
       fr: 'Rue Ibn Al Jazar, 3100 Kairouan, Tunisie · القيروان',
@@ -609,8 +605,8 @@ export const NEWS_ITEMS: NewsCommunicateItem[] = [
       ar: 'تعرّفوا على موقعنا الاستراتيجي في قلب ولاية القيروان وفضاءاتنا المصمّمة لراحة التلاميذ.',
     },
     fullText: {
-      fr: 'Située Rue Ibn Al Jazar, 3100 Kairouan, l’École Primaire Privée Fajr AlBayan offre un accès fluide aux parents et un cadre serein sécurisé avec MR Sécurité. Une visite sur place permet aux familles de découvrir nos salles de classe, la cour artistique et nos espaces d’éveil.',
-      ar: 'تقع المدرسة الابتدائية الخاصة فجر البيان بنهج ابن الجزار، 3100 القيروان، في موقع يسهل الوصول إليه مع توفير بيئة آمنة ومريحة بالتعاون مع MR Sécurité، حيث يمكن للأولياء زيارة الأقسام والساحة المدرسية.',
+      fr: 'Située Rue Ibn Al Jazar, 3100 Kairouan, l’École Primaire Privée Fajr AlBayan offre un accès fluide aux parents et un cadre serein et sécurisé. Une visite sur place permet aux familles de découvrir nos salles de classe, la cour artistique et nos espaces d’éveil.',
+      ar: 'تقع المدرسة الابتدائية الخاصة فجر البيان بنهج ابن الجزار، 3100 القيروان، في موقع يسهل الوصول إليه مع توفير بيئة آمنة ومريحة، حيث يمكن للأولياء زيارة الأقسام والساحة المدرسية.',
     },
     location: {
       fr: 'Rue Ibn Al Jazar, 3100 Kairouan, Tunisie · القيروان',
@@ -655,7 +651,7 @@ export const NEWS_ITEMS: NewsCommunicateItem[] = [
       ar: 'أكثر من 1.4 ألف متابع ووليّ تلميذ يشاركوننا مسيرة التميّز بالقيروان',
     },
     summary: {
-      fr: 'Merci aux parents, enseignants et partenaires comme MR Sécurité pour la confiance accordée à Fajr AlBayan.',
+      fr: 'Merci aux parents, enseignants et partenaires pour la confiance accordée à Fajr AlBayan.',
       ar: 'شكراً للأولياء والإطار التربوي وشركائنا على ثقتهم المتواصلة في مدرسة فجر البيان.',
     },
     fullText: {

@@ -5,6 +5,7 @@ import {
   X,
   ChevronDown,
   ArrowUpRight,
+  ArrowRight,
   Globe,
   Plus,
 } from 'lucide-react';
@@ -295,7 +296,13 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
 
           <div className="md:col-span-4">
-            <ul className="flex flex-col gap-2">
+            <ul
+              className={
+                openDropdown === 'pedagogy'
+                  ? 'grid grid-cols-1 sm:grid-cols-2 gap-2'
+                  : 'flex flex-col gap-2'
+              }
+            >
               {(openDropdown === 'pedagogy'
                 ? t.dropdowns.pedagogyLinks
                 : t.dropdowns.aboutLinks
@@ -313,21 +320,14 @@ export const Header: React.FC<HeaderProps> = ({
                         onOpenAbout();
                       } else if (item.id === 'news') {
                         scrollToSection('news-section');
-                      } else if (
-                        item.id === 'annee-1' ||
-                        item.id === 'annee-3' ||
-                        item.id === 'annee-5' ||
-                        item.id === 'annee-6'
-                      ) {
+                      } else if (item.id.startsWith('annee-')) {
                         onOpenPole(item.id);
                       }
                     }}
-                    className="w-full px-4 py-2.5 rounded-[18px] text-base font-semibold text-[#181A1E] hover:bg-[#EEF2F6] transition-colors cursor-pointer text-start flex items-center justify-between group"
+                    className="w-full px-4 py-2.5 rounded-[18px] text-sm sm:text-base font-semibold text-[#181A1E] hover:bg-[#EEF2F6] transition-colors cursor-pointer text-start flex items-center justify-between gap-2 group"
                   >
                     <span>{item.label}</span>
-                    <span className="opacity-0 group-hover:opacity-100 transition-opacity text-xs rtl:rotate-180">
-                      →
-                    </span>
+                    <ArrowRight className="w-3.5 h-3.5 shrink-0 opacity-0 group-hover:opacity-100 transition-opacity rtl:rotate-180" />
                   </button>
                 </li>
               ))}

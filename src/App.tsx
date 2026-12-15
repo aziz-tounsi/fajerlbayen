@@ -41,8 +41,8 @@ export function App() {
       descMeta.setAttribute(
         'content',
         isAr
-          ? 'المدرسة الابتدائية الخاصة فجر البيان بنهج ابن الجزار، 3100 القيروان، تونس. السنة التحضيرية والتعليم الأساسي (1 إلى 6) بالشراكة مع المعهد الفرنسي بالقيروان ومركز MEDEX — التميّز في خدمة أبنائنا.'
-          : "École Primaire Privée Fajr AlBayan à Kairouan (Rue Ibn Al Jazar, 3100). Année préparatoire et 1re à 6e année de base en partenariat avec l'Alliance Française Kairouan et le centre MEDEX — L'excellence au service de nos enfants."
+          ? 'المدرسة الابتدائية الخاصة فجر البيان بنهج ابن الجزار، 3100 القيروان، تونس. التعليم الابتدائي من السنة الأولى إلى السادسة بالشراكة مع المعهد الفرنسي بالقيروان ومركز MEDEX — التميّز في خدمة أبنائنا.'
+          : "École Primaire Privée Fajr AlBayan à Kairouan (Rue Ibn Al Jazar, 3100). Enseignement primaire de la 1re à la 6e année en partenariat avec l'Alliance Française Kairouan et le centre MEDEX — L'excellence au service de nos enfants."
       );
     }
   }, [lang]);

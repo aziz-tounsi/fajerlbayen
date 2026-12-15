@@ -137,7 +137,7 @@ export const FajrCrestLogo: React.FC<CrestProps> = ({
             FAJR ALBAYAN
           </div>
           <div className="text-[9.5px] font-semibold tracking-[0.12em] uppercase text-[#7F88A4] mt-0.5">
-            PRÉPARATOIRE · PRIMAIRE · KAIROUAN
+            ÉCOLE PRIMAIRE · KAIROUAN
           </div>
         </div>
       )}

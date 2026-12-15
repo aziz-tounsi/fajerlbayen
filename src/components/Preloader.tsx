@@ -25,9 +25,9 @@ export const Preloader: React.FC<{ lang: Lang }> = ({ lang }) => {
           FAJR ALBAYAN · فجر البيان
         </div>
         <div className="flex items-center gap-3 text-[11px] uppercase tracking-[0.16em] text-[#8D919F] font-semibold">
-          <span>{lang === 'fr' ? 'Année préparatoire' : 'السنة التحضيرية'}</span>
+          <span>{lang === 'fr' ? '1re – 6e année' : 'الأولى – السادسة'}</span>
           <span className="w-1 h-1 rounded-full bg-[#DDA00C]" />
-          <span>{lang === 'fr' ? 'Enseignement de base' : 'التعليم الابتدائي'}</span>
+          <span>{lang === 'fr' ? 'École primaire' : 'التعليم الابتدائي'}</span>
           <span className="w-1 h-1 rounded-full bg-[#DDA00C]" />
           <span>{lang === 'fr' ? 'Kairouan' : 'القيروان'}</span>
         </div>

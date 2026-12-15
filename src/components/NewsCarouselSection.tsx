@@ -1,4 +1,5 @@
 import React, { useRef, useState } from 'react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Lang, NEWS_ITEMS, UI_COPY } from '../data/schoolData';
 import { PillButton } from './Buttons';
 import { useInView } from '../hooks/useInView';
@@ -221,7 +222,7 @@ export const NewsCarouselSection: React.FC<NewsCarouselSectionProps> = ({
               aria-label={t.newsSection.prev}
               className="w-12 h-12 rounded-full bg-[#8D919F]/35 hover:bg-[#181A1E] text-[#181A1E] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
             >
-              <span className="text-lg rtl:rotate-180">←</span>
+              <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
             </button>
             <button
               type="button"
@@ -229,7 +230,7 @@ export const NewsCarouselSection: React.FC<NewsCarouselSectionProps> = ({
               aria-label={t.newsSection.next}
               className="w-12 h-12 rounded-full bg-[#181A1E] text-white hover:bg-[#22252B] flex items-center justify-center transition-transform hover:scale-105 cursor-pointer"
             >
-              <span className="text-lg rtl:rotate-180">→</span>
+              <ArrowRight className="w-4 h-4 rtl:rotate-180" />
             </button>
           </div>
 

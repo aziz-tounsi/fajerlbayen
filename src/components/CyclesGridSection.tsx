@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArrowRight } from 'lucide-react';
 import { Lang, SCHOOL_POLES, UI_COPY } from '../data/schoolData';
 import { PoleShieldEmblem } from './FajrCrestLogo';
 import { useInView } from '../hooks/useInView';
@@ -100,8 +101,9 @@ export const CyclesGridSection: React.FC<CyclesGridSectionProps> = ({
                   </div>
 
                   <div className="flex items-end justify-between mt-3 sm:mt-4">
-                    <span className="hidden sm:inline text-[11px] font-bold uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
-                      {t.newsSection.readMore} →
+                    <span className="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity">
+                      <span>{t.newsSection.readMore}</span>
+                      <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
                     </span>
                     <div className="ms-auto">
                       <PoleShieldEmblem

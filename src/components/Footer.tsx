@@ -59,7 +59,11 @@ export const Footer: React.FC<FooterProps> = ({
                       variant="grey"
                       size="large"
                       iconOnly
-                      label={`Appeler ${SCHOOL_META.phoneDisplay}`}
+                      label={
+                        lang === 'fr'
+                          ? `Appeler ${SCHOOL_META.phoneDisplay}`
+                          : `اتصل على ${SCHOOL_META.phoneDisplay}`
+                      }
                       customIcon={<Phone className="w-4 h-4" />}
                       href={SCHOOL_META.phoneHref}
                     />
@@ -79,7 +83,7 @@ export const Footer: React.FC<FooterProps> = ({
                       variant="grey"
                       size="large"
                       iconOnly
-                      label="Facebook Fajr AlBayan"
+                      label={lang === 'fr' ? 'Facebook Fajr AlBayan' : 'صفحة فيسبوك فجر البيان'}
                       customIcon={<Facebook className="w-4 h-4" />}
                       href={SCHOOL_META.facebookUrl}
                       target="_blank"
@@ -90,7 +94,7 @@ export const Footer: React.FC<FooterProps> = ({
                       variant="grey"
                       size="large"
                       iconOnly
-                      label="Localisation Kairouan"
+                      label={lang === 'fr' ? 'Localisation Kairouan' : 'موقع المدرسة بالقيروان'}
                       customIcon={<MapPin className="w-4 h-4" />}
                       href={SCHOOL_META.mapUrl}
                       target="_blank"
