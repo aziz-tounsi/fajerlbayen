@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="30" fill="#FFFFFF" stroke="#DDA00C" stroke-width="3.5" />
+  <circle cx="32" cy="32" r="25.5" stroke="#DDA00C" stroke-width="0.9" opacity="0.7" />
+  <!-- Rising Golden Sun -->
+  <path d="M22.5 29 A9.5 9.5 0 0 1 41.5 29 Z" fill="#DDA00C" />
+  <path d="M32 12V16.5M23.5 14.5L26 18.2M40.5 14.5L38 18.2M17 20L21 22.5M47 20L43 22.5" stroke="#DDA00C" stroke-width="2.2" stroke-linecap="round" />
+  <!-- Open Book -->
+  <path d="M12.5 29.5C20 28.8 26.5 31.5 32 36.2C37.5 31.5 44 28.8 51.5 29.5L50 35C43.2 34.4 37.2 36.4 32 40.2C26.8 36.4 20.8 34.4 14 35Z" fill="#0F2B5B" />
+  <path d="M11 36C19.2 34.2 26.2 36.6 32 41C37.8 36.6 44.8 34.2 53 36L51.8 38.8C44.2 37.2 37.6 39.2 32 43.2C26.4 39.2 19.8 37.2 12.2 38.8Z" fill="#DDA00C" />
+  <!-- Student Arch & Silhouettes -->
+  <path d="M20 53V44C20 39 25.5 37 32 39.2C38.5 37 44 39 44 44V53" stroke="#0F2B5B" stroke-width="2.4" stroke-linecap="round" />
+  <circle cx="27.2" cy="45.2" r="2.2" fill="#0F2B5B" />
+  <path d="M23.5 53C23.5 49.4 24.8 47.8 27.2 47.8C29.6 47.8 30.9 49.4 30.9 53Z" fill="#0F2B5B" />
+  <circle cx="36.8" cy="45.2" r="2.2" fill="#0F2B5B" />
+  <path d="M33.1 53C33.1 49.4 34.4 47.8 36.8 47.8C39.2 47.8 40.5 49.4 40.5 53Z" fill="#0F2B5B" />
+</svg>

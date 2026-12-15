@@ -1,0 +1,18 @@
+{
+  "name": "École Primaire Privée Fajr AlBayan — المدرسة الابتدائية الخاصة فجر البيان",
+  "short_name": "Fajr AlBayan",
+  "description": "École Primaire Privée à Kairouan (Rue Ibn Al Jazar, 3100). Préscolaire et 1re à 6e année primaire trilingue — L'excellence au service de nos enfants.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef2f6",
+  "theme_color": "#181a1e",
+  "lang": "fr-TN",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
