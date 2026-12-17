@@ -44,11 +44,12 @@ export const ExperienceBannerSection: React.FC<
           transform: `rotateX(${tilt}deg)`,
         }}
       >
-        {/* Background Dawn Campus Image with continuous Ken Burns breathing motion */}
+        {/* Background Campus Building Photo with continuous Ken Burns breathing motion */}
         <img
           src="/images/campus-banner.jpg"
-          alt="Campus de l'École Primaire Privée Fajr AlBayan à Kairouan au lever du jour"
+          alt="Façade de l'École Primaire Privée Fajr AlBayan à la Rue Ibn Al Jazar, Kairouan"
           className="absolute inset-0 w-full h-full object-cover z-1 animate-ken-burns"
+          style={{ objectPosition: 'center 42%' }}
         />
 
         {/* Golden Dawn Shimmer Beam sweeping gently across the card */}

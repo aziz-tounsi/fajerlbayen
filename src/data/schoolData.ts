@@ -520,7 +520,7 @@ export const SCHOOL_POLES: SchoolPoleItem[] = [
     accentPrimary: '#c41538',
     accentSecondary: '#dda00c',
     image: '/images/campus-banner.jpg',
-    imagePosition: '70% 50%',
+    imagePosition: 'center 38%',
     description: {
       fr: 'Préparation méthodique et intensive au concours national de fin d’études primaires (Sixième — collèges pilotes) dans un cadre encadré et sécurisé.',
       ar: 'إعداد منهجي متكامل للنجاح والتفوّق في مناظرة الدخول إلى المدارس الإعدادية النموذجية (السيزيام) في فضاء مؤطّر وآمن.',
@@ -613,7 +613,7 @@ export const NEWS_ITEMS: NewsCommunicateItem[] = [
       ar: 'نهج ابن الجزار، 3100 القيروان، تونس',
     },
     image: '/images/campus-banner.jpg',
-    imagePosition: '68% 45%',
+    imagePosition: 'center 42%',
     fbUrl: 'https://www.facebook.com/events/28257738500481842/',
   },
   {

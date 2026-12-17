@@ -161,8 +161,8 @@ const CustomSelect: React.FC<{
 const GALLERY_FRAMES = [
   {
     src: '/images/campus-banner.jpg',
-    fr: 'Architecture du campus de Fajr AlBayan à l’aube — Kairouan',
-    ar: 'هندسة فضاء مدرسة فجر البيان عند الفجر — القيروان',
+    fr: 'Façade de l’École Primaire Privée Fajr AlBayan — Rue Ibn Al Jazar, Kairouan',
+    ar: 'واجهة المدرسة الابتدائية الخاصة فجر البيان — نهج ابن الجزار، القيروان',
   },
   {
     src: '/images/hero-students.jpg',
